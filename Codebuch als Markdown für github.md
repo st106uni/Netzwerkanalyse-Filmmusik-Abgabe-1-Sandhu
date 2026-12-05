@@ -31,35 +31,34 @@ Beispiel ID: stsp200 für Steven Spielberg, der Director ist
 Ausgeschriebener Name des Knotens, bei Personen Vor- und Nachname, bei Studios vollständiger Name usw.
 
 **type**\
-Definiert den Typ des Knotens: es gibt die Typen film, director oder composer (werden auch durch die ID gekennzeichnet)
+Definiert den Typ des Knotens: es gibt die Typen film, director oder composer und studio (werden auch durch die ID gekennzeichnet).
 
 **oscar**\
-Steht für gewonnene Oscars eines Films (nicht von Personen): entweder yes oder no
+Steht für gewonnene Oscars eines Films (nicht von Personen): entweder yes oder no. Es zählen nur Oscars im Bereich Filmmusik.
 
 **oscar_nom**\
-Steht für Oscarnominierungen (ausschließlich von Filmen und nicht von Personen): entweder yes oder no
+Steht für Oscar-Nominierungen (ausschließlich von Filmen und nicht von Personen): entweder yes oder no. Auch hier gilt nur der Oscar für Filmmusik.
 
 **imdb_rating**\
-IMDB ist eine Plattform, Rating von 1-10 Sternen, unterschiedliche Gewichtung der Stimmgaben
+IMDb ist eine Plattform, Rating von 1-10 Sternen, unterschiedliche Gewichtung der Stimmgaben.
 
 **year**\
 Erscheinungsjahr des Films.
 
 **genre**\
-Das Film-Genre zB.: Thriller, Horror, Drama etc. Sind bei imdb mehrere Genres einem Film zugeordnet zählt nur das Erstgenannte
+Das Film-Genre zB.: Thriller, Horror, Drama etc. Sind bei IMDb mehrere Genres einem Film zugeordnet zählt nur das Erstgenannte.
 
 **studio**\
-Name des Produktionsstudios hinter dem jeweiligen Film zB.: 20th Century Fox, Universial oder Columbia
+Name des Produktionsstudios hinter dem jeweiligen Film zB.: 20th Century Fox, Universial Pictures oder Columbia Pictures.
 
 **sex**\
+Das Geschlecht von Directors oder Composers.
 m = male
 
 f = female
 
-d = diverse
-
 **nationality**\
-Nationalität von composer oder director zB.: USA, Germany, bei 2 Nationalitäten wird der Geburtstort der Person nehmen
+Nationalität von Composers, Directors oder auch von Studios zB.: USA, Germany, bei 2 Nationalitäten wird das Geburtsland der Person eingetragen.
 
 **birthyear**\
 Geburtsjahr von composer oder director zB.: 1975 oder 1940
