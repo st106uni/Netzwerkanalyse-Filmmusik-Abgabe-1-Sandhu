@@ -29,7 +29,7 @@ Die vier Knoten-Kategorien sind:
 Beispiel ID: stsp200 für Steven Spielberg, der Director ist
 
 **name**\
-Ausgeschriebener Name des Knotens, bei Personen Vor- und Nachname, bei Studios vollständiger Name usw.
+Ausgeschriebener Name des Knotens: Bei Personen Vor- und Nachname, bei Studios vollständiger Name und die Filme tragen den Originaltitel, so wie bei IMDb angegeben.
 
 **type**\
 Definiert den Typ des Knotens: es gibt die Typen film, director, composer und studio (werden auch durch die ID gekennzeichnet).
@@ -41,7 +41,7 @@ Steht für gewonnene Oscars eines Films (nicht von Personen): entweder yes oder 
 Steht für Oscar-Nominierungen (ausschließlich von Filmen und nicht von Personen): entweder yes oder no. Auch hier gilt nur der Oscar für Filmmusik.
 
 **imdb_rating**\
-IMDb ist eine Plattform, Rating von 1-10 Sternen, unterschiedliche Gewichtung der Stimmgaben.
+IMDb steht für die amerikanische Online-Datenbank „Internet Movie Database“. Das Rating der Filme hat 1-10 Sterne. Es gibt ein unterschiedliche Gewichtung der Stimmgaben, aus denen sich das Rating zusammensetzt.
 
 **year**\
 Erscheinungsjahr des Films.
