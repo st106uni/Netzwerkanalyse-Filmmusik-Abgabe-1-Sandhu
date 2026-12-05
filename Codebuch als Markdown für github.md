@@ -8,7 +8,8 @@
 
 ## Ursprung und Datenerhebung
 
-Die Daten wurden von der Gruppe Filmmusik im Sommer-Herbst 2026 erhoben. Die Datenerhebung wurde im Oktober 2026 fertiggestellt. Die Erhebung entspricht dabei dem Stand vom 28.08.2026. Da sich das IMDb-Ranking dynamisch ändern kann, war es wichtig, einen abgegrenzten Zeitrahmen festzulegen, auf den sich die Daten stützen. Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit Akteuren als Personen, Filmen und Filmstudios.
+Die Erhebung des vorliegenden Netzwerks basiert auf der amerikanischen Online-Datenbank „Internet Movie Database“, die als die bekannteste Datenbank für Informationen rund um Filme, TV Shows, Serien oder Videospiele gilt (IMDb, o.J., o.S.). Die Daten wurden von der Gruppe Filmmusik im Sommer-Herbst 2026 erhoben, die Erhebung wurde dabei im Oktober 2026 fertiggestellt. Es wurden die Top 250 Filme des IMDb-Rankings mit weiteren Informationen erfasst, das Ranking für die Datenerhebung entspricht dem Stand vom 28.08.2026. Da sich das Top 250 IMDb-Ranking der Filme dynamisch ändern kann, war es wichtig, einen abgegrenzten Zeitrahmen festzulegen, auf den sich die Daten stützen.
+Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit Akteuren als Personen, Filmen und Filmstudios.
 
 ## Die NODE-Attribute
 
@@ -31,7 +32,7 @@ Beispiel ID: stsp200 für Steven Spielberg, der Director ist
 Ausgeschriebener Name des Knotens, bei Personen Vor- und Nachname, bei Studios vollständiger Name usw.
 
 **type**\
-Definiert den Typ des Knotens: es gibt die Typen film, director oder composer und studio (werden auch durch die ID gekennzeichnet).
+Definiert den Typ des Knotens: es gibt die Typen film, director, composer und studio (werden auch durch die ID gekennzeichnet).
 
 **oscar**\
 Steht für gewonnene Oscars eines Films (nicht von Personen): entweder yes oder no. Es zählen nur Oscars im Bereich Filmmusik.
@@ -54,11 +55,10 @@ Name des Produktionsstudios hinter dem jeweiligen Film zB.: 20th Century Fox, Un
 **sex**\
 Das Geschlecht von Directors oder Composers.
 m = male
-
 f = female
 
 **nationality**\
-Nationalität von Composers, Directors oder auch von Studios zB.: USA, Germany, bei 2 Nationalitäten wird das Geburtsland der Person eingetragen.
+Nationalität von Composers, Directors. Bei Studios bedeutet ein Eintrag das Herkunftsland oder wo der Unternehmenssitz ist. zB.: USA, Germany, bei 2 Nationalitäten wird das Geburtsland der Person eingetragen.
 
 **birthyear**\
 Geburtsjahr von composer oder director zB.: 1975 oder 1940
@@ -85,4 +85,4 @@ Es gibt verschiedene Beziehungsarten zwischen zwei Knoten, die relationship gena
 3 = zwischen studio und film
 
 **year**\
-Erscheinungsjahr des Films, wie in der Nodelist.
+Das Jahr, indem eine Beziehung/Kooperation stattfand. Dabei zählt aber nur das Erscheinungsjahr des Films, an dem Personen oder das Studio beteiligt waren.
