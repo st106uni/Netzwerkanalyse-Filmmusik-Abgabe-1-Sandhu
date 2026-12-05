@@ -1,7 +1,5 @@
 # CODEBUCH Datensatz Filmmusik
 
-Erstellt von: Sarah Tepel
-
 ## Inhalt des Codebuchs
 
 -   Ursprung und Datenerhebung
@@ -10,12 +8,12 @@ Erstellt von: Sarah Tepel
 
 ## Ursprung und Datenerhebung
 
-Die Daten wurden von der Gruppe Filmmusik im Sommer 2026 erhoben. Die Datenerhebung wurde im Oktober 2026 fertiggestellt. Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit Akteuren als Personen und Filmstudios.
+Die Daten wurden von der Gruppe Filmmusik im Sommer-Herbst 2026 erhoben. Die Datenerhebung wurde im Oktober 2026 fertiggestellt. Die Erhebung entspricht dabei dem Stand vom 28.08.2026. Da sich das IMDb-Ranking dynamisch ändern kann, war es wichtig, einen abgegrenzten Zeitrahmen festzulegen, auf den sich die Daten stützen. Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit Akteuren als Personen, Filmen und Filmstudios.
 
 ## Die NODE-Attribute
 
 **id**\
-Die ID ist die eindeutige Identifikation jedes Knotens. Die IDs der Nodelist stimmen komplett mit den IDs der Edgelist überein. Ids werden mithilfe der ersten zwei Buchstaben von Vor-und Nachnamen (oder Teilnamen) eines Knotens + mit der richtigen Typisierungskategorie erstellt.
+Die ID ist die eindeutige Identifikation jedes Knotens. Die IDs der Nodelist stimmen komplett mit den IDs der Edgelist überein. IDs werden mithilfe der ersten zwei Buchstaben von Vor-und Nachnamen (oder Teilnamen) eines Knotens + mit der richtigen Typisierungskategorie erstellt.
 
 Die vier Knoten-Kategorien sind:
 
@@ -23,9 +21,11 @@ Die vier Knoten-Kategorien sind:
 
 200 = director
 
-300 = composer 400 = studio
+300 = composer
 
-Beispiel ID: stsp200 für Steven Spielberg
+400 = studio
+
+Beispiel ID: stsp200 für Steven Spielberg, der Director ist
 
 **name**\
 Ausgeschriebener Name des Knotens, bei Personen Vor- und Nachname, bei Studios vollständiger Name usw.
