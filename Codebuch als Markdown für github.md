@@ -9,12 +9,12 @@
 ## Ursprung und Datenerhebung
 
 Die Erhebung des vorliegenden Netzwerks basiert auf der amerikanischen Online-Datenbank „Internet Movie Database“, die als die bekannteste Datenbank für Informationen rund um Filme, TV Shows, Serien oder Videospiele gilt (IMDb, o.J., o.S.). Die Daten wurden von der Gruppe Filmmusik im Sommer-Herbst 2026 erhoben, die Erhebung wurde dabei im Oktober 2026 fertiggestellt. Es wurden die Top 250 Filme des IMDb-Rankings mit weiteren Informationen erfasst, das Ranking für die Datenerhebung entspricht dem Stand vom 28.08.2026. Da sich das Top 250 IMDb-Ranking der Filme dynamisch ändern kann, war es wichtig, einen abgegrenzten Zeitrahmen festzulegen, auf den sich die Daten stützen.
-Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit Akteuren als Personen, Filmen und Filmstudios.
+Das Netzwerk ist ein ungerichtetes multimode-mode Netzwerk mit folgenden Akteuren: Filmen, Directors, Composers und Filmstudios.
 
 ## Die NODE-Attribute
 
 **id**\
-Die ID ist die eindeutige Identifikation jedes Knotens. Die IDs der Nodelist stimmen komplett mit den IDs der Edgelist überein. IDs werden mithilfe der ersten zwei Buchstaben von Vor-und Nachnamen (oder Teilnamen) eines Knotens + mit der richtigen Typisierungskategorie erstellt.
+Die ID ist die eindeutige Identifikation jedes Knotens. Die IDs der Nodelist stimmen komplett mit den IDs der Edgelist überein. IDs werden mithilfe der ersten zwei Buchstaben von Vor-und Nachnamen (oder Teilnamen) eines Knotens und mit der richtigen Typisierungskategorie erstellt.
 
 Die vier Knoten-Kategorien sind:
 
@@ -70,7 +70,7 @@ Leere Zellen in der Daten-Tabelle in github werden durch RStudio mit NA (not ava
 ## Die EDGE-Attribute
 
 **id**\
-Identische ID wie aus der Nodelist zur Identifikation der Knoten.
+Identische ID wie in der Nodelist zur Identifikation der Knoten.
 
 **from (mit ID)**\
 Verbindung von einem Knoten zu einem anderen.
